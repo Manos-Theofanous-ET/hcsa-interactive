@@ -22,13 +22,15 @@ export function AboutSection() {
             The station is one open room where people watch Earth, move freely, relax among living plants,
             meet and do research. It is made from {N.face_count.display} panels that all connect the same way.
             That means it can be built in factories on Earth, launched in pieces and put together in orbit.
+            This is an older page: the 3D scene above shows an earlier version of the shell.
           </p>
           <p>
             We are a student team at Brown University, supported by Brown's UTRA research program and by
             our faculty advisors. We are on step {N.roadmap_current.display} of {N.roadmap_total.display}.
-            A stress model of the whole shell set the sizes in Rev D, the version of our design that we
-            signed on 14 October 2026. Now we are building the seam between two panels at full size, so we
-            can test it on real hardware.
+            Our working design is Rev F, from November 2026: small glass panes, thinner ribs and a cabin
+            at {N.revf_cabin_pressure.display}. In December we checked every number against its source and
+            rebuilt the 3D model. Everything so far is a computer model. Next we build the seam between two
+            panels at full size, so we can test it on real hardware.
           </p>
         </div>
         <div data-reveal>
