@@ -9,8 +9,8 @@ import { NUMERICS as N } from "../numerics";
 export const CONTACT_EMAIL = "";
 
 export const nowWorkingOn: string[] = [
-  "This fall we are building the seam test pieces. They are full-size slices of the joint between two panels, plus a " + N.coupon_size.display + " length of it to check for air leaks. The drawings come out on " + N.drawing_release.display + ". In late January and February 2027 we pull the slices apart in a " + N.t1_frame_capacity.display + " load frame at Brown, with a " + N.daq_channels.display + " strain recorder on loan from Dewesoft.",
-  "We are sizing the corner node and the hardpoint in the middle of each seam. The stress model of the whole shell, run from 9 to 12 October, showed that these two parts carry the pull across the seam. So our test pieces copy the Rev D seam.",
+  "This fall we are building the seam test pieces. They are full-size slices of the joint between two panels, plus a " + N.coupon_size.display + " length of it to check for air leaks. The drawings went to fabrication review on 17 November 2026. If the parts are funded, in late January and February 2027 we pull the slices apart in a " + N.t1_frame_capacity.display + " load frame at Brown, with a " + N.daq_channels.display + " strain recorder on loan from Dewesoft.",
+  "We are designing the joints that are still open: the ends of the ribs, the main rib where it meets the corner block, and the hardpoint fittings along each seam. Our check of 11 December 2026 showed that the results depend on them. We are also adding a second pressure pane to every window and cutting mass.",
   "In spring 2027 we measure how strong our glass really is. We bend borosilicate bars, " + N.t0_bar_width_in.display + " wide and " + N.t0_bar_thickness_in.display + " thick, until they break, the way the ENGN 1440 class does it. That result picks the final pane size. After that we test one panel at quarter scale under water pressure.",
   "Every physical test runs on the computer first. Nothing is machined until its digital twin, the computer model of that test, has a signed test sheet.",
 ];

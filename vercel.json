@@ -56,6 +56,11 @@
       "permanent": false
     },
     {
+      "source": "/explorer",
+      "destination": "/explorer/",
+      "permanent": false
+    },
+    {
       "source": "/story",
       "destination": "/story/",
       "permanent": false
@@ -70,6 +75,10 @@
     {
       "source": "/research/",
       "destination": "/research/index.html"
+    },
+    {
+      "source": "/explorer/",
+      "destination": "/explorer/index.html"
     },
     {
       "source": "/story/",
