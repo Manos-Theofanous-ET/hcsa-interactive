@@ -561,11 +561,11 @@ export const NUMERICS = {
     source: "Rev F master model, public/model (baseline of 5 Nov 2026)",
   },
   revf_clear_glass_hex: {
-    value: 53.2,
+    value: 53.6,
     unit: "%",
-    label: "Clear glass in one hexagon, seen square-on, Rev F solid model (the earlier 60.9 percent counted the frame as a straight band)",
-    display: "about 53 percent",
-    source: "Rev F model notes (11 Dec 2026); Verified baseline and next steps (11 Dec 2026)",
+    label: "Clear glass in one hexagon, seen square-on, Rev F solid model with the 50 mm seat lip (53.2 with the old 56.6 mm lip; the earlier 60.9 percent counted the frame as a straight band)",
+    display: "about 54 percent",
+    source: "Rev F model rebuilt 25 Dec 2026 (seat lip decided by Manos 18 Dec 2026); Verified baseline and next steps (11 Dec 2026)",
   },
   al_allowable: {
     value: 145,
