@@ -189,3 +189,25 @@ design spec are `public/downloads/HCSA-Rev-D-blueprint-pack-14-Oct-2026.pdf` and
 `public/downloads/HCSA-Rev-S-drawings-explained-26-Sep-2026.pdf`, is kept for reference.
 `public/tests/index.html` is not generated; edit it by hand.
 `vercel.json` rewrites `/plan` and `/blueprints` to those pages ahead of the SPA fallback.
+
+---
+
+## Facility explorer (`public/explorer/`)
+
+The Rev F facility explorer (11 Dec 2026) is a folder of static files with no build
+step. It is served at `/explorer/`, inside the team area (the password gate in
+`middleware.ts` covers it; add `/explorer` to the `PUBLIC` list there to open it to
+everyone). Its texts are all in `public/explorer/parts.js`. Its rules: "facility",
+never "habitat"; no people; mass only as the Rev F mass budget gives it, named a
+planning estimate with its basis; never a statement that one launch carries it.
+The model file is `models/hcsa_revF_facility.glb.json` (the Rev F GLB, gzipped and
+base64 in JSON). Inter is loaded from `/fonts/`, not from Google Fonts.
+
+## Rev F stills (`public/preview/revf/`)
+
+Web-size copies of the Rev F model stills, used on the front page: since 25 Dec 2026
+the renders of the model rebuilt with the 50 mm seat lip (`models/revF-2026-12-25/renders/`
+in the project files; 1,600 px, the unlabelled exploded views 1,200 px, JPEG quality 85).
+The seat lip in `scripts/revf-drawings/src/hcsa_params_revF.json` is 50 mm since the same
+day, and sheet RF-05 was reissued from it.
+Each caption there says which parts are drawn at true size and which are concept.

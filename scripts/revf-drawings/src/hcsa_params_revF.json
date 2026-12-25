@@ -49,7 +49,7 @@
   "web": [20.0, "carried"],
   "flange_width": [50.0, "carried"],
   "flange_thickness": [10.0, "carried"],
-  "seat_lip_hex": [56.6, "PROPOSAL_APPLIED (OPEN-17)"],
+  "seat_lip_hex": [50.0, "DECIDED 18 Dec 2026 (Manos): 50 mm lip, pane edge as drawn, bite 40.0 mm; was 56.6 (OPEN-17)"],
   "seat_lip_pent": [50.0, "carried"],
   "material_test": ["6061-T651", "carried"],
   "material_flight": ["2219-T851", "carried"]

@@ -100,11 +100,28 @@ table.stack td.group{padding-top:18px}}
 <main>
 
 <header class="hero"><div class="wrap">
-<p class="eyebrow">The plan for fall 2026. We wrote it on 28 September 2026, added the Rev D note on 14 October 2026 and updated it on 23 October 2026.</p>
+<p class="eyebrow">The plan for fall 2026. We wrote it on 28 September 2026, added the Rev D note on 14 October 2026 updated it on 23 October 2026 and added the 11 December note.</p>
 <h1>This fall we build the seam between two panels. We pull it apart in late January.</h1>
 <p class="lead">We take the joint where two panels meet from a design on paper to hardware we have built and measured. We also do the analysis it depends on, for the loads, the glass strength and the frame material, so the tests mean something. Every test runs on the computer first.</p>
-<p style="margin-top:24px"><a class="btn" href="#need">What we need from sponsors</a><a class="btn" href="/blueprints/">See the blueprints</a><a class="btn" href="#nov">What changed in November</a><a class="btn" href="/downloads/HCSA-Rev-F-sheets-RF-01-to-RF-04-5-Nov-2026.pdf">Rev F sheets (PDF)</a></p>
+<p style="margin-top:24px"><a class="btn" href="#need">What we need from sponsors</a><a class="btn" href="/blueprints/">See the blueprints</a><a class="btn" href="#dec">Where it stands, 11 December</a><a class="btn" href="#nov">What changed in November</a><a class="btn" href="/downloads/HCSA-Rev-F-sheets-RF-01-to-RF-04-5-Nov-2026.pdf">Rev F sheets (PDF)</a></p>
 </div></header>
+
+<section id="dec" style="padding:32px 0"><div class="wrap">
+<p class="eyebrow">Where the design stands on 11 December 2026</p>
+<p>In December we checked every number we quote against its source, rebuilt the 3D model from the Rev F drawings, wrote one analysis report and made a first full mass estimate. Everything here is a computer model or a hand calculation. No physical test has run yet. Where this note and the older notes below disagree, this one is current.</p>
+<ul class="dots"><li><b>Load cases (decided 11 December).</b> Tolerance and temperature are stacked on the design pressure of 12.3 psia. An open hatch to the host station is a fault case with no factor, guarded by a second relief valve. The corner ties stay at 180 kN and the corner stays aluminium until the corner is run again. The rule is not in TRUTH yet, and it holds only if the host station agrees to a hatch that stays shut.</li>
+<li><b>A second pressure pane (decided 11 December).</b> The glass follows NASA-STD-5018, which asks for a redundant pressure pane in every window. Rev F draws one pane. The second is not drawn yet: glass or acrylic, its seat and its seal are open.</li>
+<li><b>Mass is to be cut (decided 11 December).</b> The Rev F mass budget (11 December, updated 25 December for the 50 mm seat lip) is a planning estimate: 84.1 t basic, 101.9 t with growth allowance (21 percent, the top of the ANSI/AIAA S-120A ranges) and 113.3 t at launch with cradles taken as 10 percent. Nothing is weighed, no drawing is released, and the figures include a second pane as 21 mm glass. The October size study assumed 50 to 60 t; the earlier 36.1 and 44.1 t were partial sums. The launch plan is open.</li>
+<li><b>Limits.</b> 145 MPa for 6061-T6 plate (6061-T6 in the analysis, flight alloy open) and 131 MPa for extrusions. The earlier 160 MPa is retired.</li>
+<li><b>Main ribs.</b> Fully stacked at 12.3 psia they reach 102 to 123 MPa of 145, the frame bows 0.35 to 0.78 mm of 1.0, and the secondary ribs reach 65 to 92 MPa of 131 (station model of 27 November). These are ranges, from pinned to rigid rib-end joints, because 36 of the 54 rib-end joints in a hexagon are not designed.</li>
+<li><b>What does not pass as drawn.</b> The bolts of the main rib's cabin-side flange carry 19 to 29 kN against 16.6 kN allowed in the 8 mm web, on a proposed bearing value of 217.5 MPa. A closer bolt pitch near the rib's ends is proposed as the fix and is not adopted yet. Nothing joins the main rib to its corner block in the drawings.</li>
+<li><b>Glass.</b> The pane stress in the station model is 8.4 MPa, an upper value; the closed-form value for the real 531 mm pane is 6.1 MPa and about 7.5 MPa is the best estimate. Whether the pane passes depends on the Weibull modulus, which nobody has measured for this glass.</li>
+<li><b>Clear glass.</b> Square-on, 53.6 percent of a hexagon and 38.3 percent of the whole shell is open glass (Rev F solid model of 25 December, with the 50 mm seat lip Manos chose on 18 December). The 61 percent in the November note counted the frame as a straight band.</li>
+<li><b>Seam.</b> At 4 kN preload the worst bolt keeps 40 percent in the 5 November slice model and 19 percent in the 15 November one. Quote both.</li>
+<li><b>Corner.</b> The corner numbers under the new rule are estimates, about 0.65 mm of 0.8 and 218 to 226 kN of 227, not runs. With pinned rib joints the worst tie is at its limit by estimate, so the corner has to be run again once the rib joints are designed.</li>
+<li><b>Launch.</b> The launch models of 15 November ran a 1,564 kg panel; the mass budget gives 1,993 to 3,048 kg. They have to be run again at the real mass.</li></ul>
+<p>The full account is in the engineering analysis report in the <a href="/team/">team area</a>, and the parts can be looked at one by one in the <a href="/explorer/">facility explorer</a>.</p>
+</div></section>
 
 <section id="nov" style="padding:32px 0"><div class="wrap">
 <p class="eyebrow">What changed on 4 and 5 November 2026 (Rev F)</p>

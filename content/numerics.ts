@@ -508,6 +508,93 @@ export const NUMERICS = {
     display: "8 November 2026",
     source: "Fall plan 28 Sep 2026; decision 23 Oct 2026 (TRUTH Rev E in preparation)",
   },
+  // ---- Rev F (decisions of 2 to 17 Nov 2026) and the state on 11 Dec 2026.
+  // These are what the copy quotes now. The Rev D and Rev E entries above stay
+  // as history: the 3D scene and the older drawings still show them. ----
+  revf_cabin_pressure: {
+    value: 81,
+    unit: "kPa",
+    label: "Cabin pressure, Rev F (0.8 atm, 26 percent oxygen)",
+    display: "0.8 atm",
+    source: "TRUTH Rev F working baseline (decisions of 4 and 5 Nov 2026; Rick's sign-off 10 Nov 2026)",
+  },
+  revf_design_pressure: {
+    value: 12.3,
+    unit: "psia",
+    label: "Design pressure under the load-case rule decided 11 Dec 2026 (hatch open is a fault case)",
+    display: "12.3 psia",
+    source: "Verified baseline and next steps (11 Dec 2026); stacking note 11 Dec 2026",
+  },
+  revf_hex_force: {
+    value: 1066,
+    unit: "kN",
+    label: "Pressure load on one hexagon at 0.8 atm (13.15 m2 x 81.06 kPa)",
+    display: "1.07 MN",
+    source: "content/numerics.ts hex_area x revf_cabin_pressure; fall plan page, 5 Nov 2026 note",
+  },
+  revf_frame_depth: {
+    value: 180,
+    unit: "mm",
+    label: "Edge frame depth, Rev F",
+    display: "180 mm",
+    source: "TRUTH Rev F working baseline (decisions of 4 and 5 Nov 2026; Rick's sign-off 10 Nov 2026)",
+  },
+  revf_l7_thickness: {
+    value: 21,
+    unit: "mm",
+    label: "Pressure pane thickness, BOROFLOAT 33, Rev F (decided 5 Nov 2026)",
+    display: "21 mm",
+    source: "TRUTH Rev F working baseline (decisions of 4 and 5 Nov 2026; Rick's sign-off 10 Nov 2026)",
+  },
+  revf_bolts_per_seam: {
+    value: 16,
+    unit: "bolts",
+    label: "Seam bolts per seam, NAS6705U27 at 4 kN, Rev F",
+    display: "16",
+    source: "TRUTH Rev F working baseline (decisions of 4 and 5 Nov 2026; Rick's sign-off 10 Nov 2026)",
+  },
+  revf_volume_clear: {
+    value: 493,
+    unit: "m³",
+    label: "Clear room inside the ribs, Rev F model",
+    display: "about 490 m³",
+    source: "Rev F master model, public/model (baseline of 5 Nov 2026)",
+  },
+  revf_clear_glass_hex: {
+    value: 53.6,
+    unit: "%",
+    label: "Clear glass in one hexagon, seen square-on, Rev F solid model with the 50 mm seat lip (53.2 with the old 56.6 mm lip; the earlier 60.9 percent counted the frame as a straight band)",
+    display: "about 54 percent",
+    source: "Rev F model rebuilt 25 Dec 2026 (seat lip decided by Manos 18 Dec 2026); Verified baseline and next steps (11 Dec 2026)",
+  },
+  al_allowable: {
+    value: 145,
+    unit: "MPa",
+    label: "Allowable stress used for 6061-T6 plate (6061-T6 in the analysis, flight alloy open)",
+    display: "145 MPa",
+    source: "Verified baseline and next steps (11 Dec 2026); NASA-STD-5001B",
+  },
+  main_rib_stress_low: {
+    value: 102,
+    unit: "MPa",
+    label: "Main rib stress, fully stacked at 12.3 psia, rib-end joints rigid (station model of 27 Nov 2026)",
+    display: "102 MPa",
+    source: "Verified baseline and next steps (11 Dec 2026); stacking note 11 Dec 2026",
+  },
+  main_rib_stress_high: {
+    value: 123,
+    unit: "MPa",
+    label: "Main rib stress, fully stacked at 12.3 psia, secondary rib ends pinned (station model of 27 Nov 2026)",
+    display: "123 MPa",
+    source: "Verified baseline and next steps (11 Dec 2026); stacking note 11 Dec 2026",
+  },
+  ansys_runs: {
+    value: 463,
+    unit: "runs",
+    label: "Ansys runs to 1 Dec 2026",
+    display: "463",
+    source: "HCSA Ansys test report, Rev D to Rev F (11 Dec 2026)",
+  },
 } as const satisfies Record<string, Numeric>;
 
 export type NumericId = keyof typeof NUMERICS;
@@ -515,8 +602,8 @@ export type NumericId = keyof typeof NUMERICS;
 /** Plain-language comparisons derived from the values above, so copy for
  *  non-engineers still traces back to a cited number. */
 export const PLAIN = {
-  /** Hex pressure load expressed as a weight (kN / g → tonnes). */
-  hex_force_tonnes: Math.round(NUMERICS.hex_force_1atm.value / 9.81),
+  /** Hex pressure load at the Rev F cabin pressure of 0.8 atm, expressed as a weight (kN / g → tonnes). */
+  hex_force_tonnes: Math.round(NUMERICS.revf_hex_force.value / 9.81),
   /** Enclosed volume as a fraction of a 2,500 m³ Olympic pool (50 × 25 × 2 m). */
   pool_fraction: NUMERICS.volume_enclosed.value / 2500,
 } as const;

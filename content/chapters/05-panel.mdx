@@ -3,13 +3,13 @@ import { NUMERICS as N } from "@content/numerics";
 | # | Layer, from outside to inside |
 |---|---|
 | **01** | An outer pane that takes the hits from space dust |
-| **02** | The aluminium edge frame, **{N.frame_depth.display}** deep, which carries the load |
+| **02** | The aluminium edge frame, **{N.revf_frame_depth.display}** deep, which carries the load |
 | **03** | A layer of gas that insulates |
 | **04** | See-through solar cells |
 | **05** | A tint that darkens when we want it to |
 | **06** | A sliding solar shade for privacy |
-| **07** | The pressure pane that holds the air in, made of **{N.reve_l7_thickness.display}** borosilicate glass and resting on the ribs |
+| **07** | The pressure pane that holds the air in, made of **{N.revf_l7_thickness.display}** borosilicate glass and resting on the ribs |
 
-Rev D, the version of our design that we have signed, has **{N.panes_per_hex.display}** panes of **{N.l7_thickness.display}** glass in each hexagon, and the drawings and the 3D model show it. On 23 October we decided that Rev E, the next version, will have **{N.reve_panes_per_hex.display}** smaller panes, **{N.reve_pane_side.display}** on a side. Its drawings come out on {N.drawing_release.display}.
+In Rev F, our working design since November, each hexagon has **{N.reve_panes_per_hex.display}** small panes, **{N.reve_pane_side.display}** on a side, and {N.revf_clear_glass_hex.display} of it is clear glass. The 3D scene on this page still shows the older shell with larger panes. On 11 December we decided to add a second pressure pane to every window, as NASA's rules for windows ask. It is not drawn yet.
 
-Air pressure pulls on each seam with **{N.seam_tension.display}**. A solid block at each corner, the corner node, and a pinned fitting halfway along the seam, the hardpoint, carry that pull. Both are still proposals, sized in our computer models on 16 October. The **{N.bolts_per_seam.display}** bolts along a seam only press the seals shut, and the seals are **{N.reve_seal_rings.display}** butyl loops and a silicone bead.
+A solid block at each corner, the corner node, and pinned fittings along each seam, the hardpoints, carry the pull of the air pressure. The **{N.revf_bolts_per_seam.display}** bolts along a seam only press the seals shut, and the seals are **{N.reve_seal_rings.display}** butyl loops and a silicone bead. In our computer models the main ribs reach {N.main_rib_stress_low.display} to {N.main_rib_stress_high.display} against a limit of {N.al_allowable.display} (6061-T6 in the analysis, flight alloy open). Some joints are not designed yet, and nothing has been tested in hardware.
