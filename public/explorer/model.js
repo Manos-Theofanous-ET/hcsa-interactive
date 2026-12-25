@@ -113,8 +113,8 @@ function glassify(m, f0) {
 // satin: the mirror-like part of the light that comes straight from the sun or a lamp is capped. Sunlight that skims
 //   along a rib then lands as a patch of light, not as a white streak with the grain of the shadow map in it.
 // cabin: sunlight that has come in through the window stack is weaker than sunlight outside. The share is set by the
-//   app and is a drawing choice, not the stack's transmission: the life support report of 11 Dec 2026 estimates about
-//   14 % of visible light with the solar layer on and the tint clear. 'depth' is for the parts of a panel, whose
+//   app and is a drawing choice, not the stack's transmission: the life support report (updated 25 Dec 2026) estimates about
+//   13 % of visible light with the solar layer on, the tint clear and both pressure panes. 'depth' is for the parts of a panel, whose
 //   own frame has +Y toward the cabin and the pressure pane at 0.18 to 0.20 m; 'all' is for the cabin's contents.
 const SUN_INSIDE = { value: 0.45 };
 const SATIN_FROM = 'reflectedLight.directSpecular += irradiance * BRDF_GGX( directLight.direction, geometryViewDir, geometryNormal, material );';

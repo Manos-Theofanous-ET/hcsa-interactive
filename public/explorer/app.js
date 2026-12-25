@@ -83,7 +83,7 @@ async function main() {
   // in applyLight, in place of the scene's own.
   for (const m of [...model.inner, ...model.glass]) m.envMap = scene.environment;
   // These shares are drawing choices that keep the cabin readable. They are not the window stack's transmission, which the
-  // life support report of 11 Dec 2026 estimates at about 14 % of visible light (solar layer on, tint clear).
+  // life support report (updated 25 Dec 2026, both pressure panes) estimates at about 13 % of visible light (solar layer on, tint clear).
   const CABIN_SHARE = 0.4, GLASS_INSIDE = 0.3, GLASS_BENCH = 0.3, SUN_THROUGH_GLASS = 0.45;
   ui.tex.style.width = '55%';
 
