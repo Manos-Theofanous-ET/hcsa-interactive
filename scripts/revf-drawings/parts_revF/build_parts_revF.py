@@ -799,7 +799,7 @@ def build_frames(which):
                  f"{coplanar:.6f} mm. The first bolt hole's edge is {bolts[0] - end_at_bolt - D_SEAM_HOLE / 2:.1f} mm from the end. "
                  f"NOT IN THIS SOLID: the three hardpoint blocks (web thickened to 50 over 240 mm at {EDGE / 4:g}, {EDGE / 2:g}, {3 * EDGE / 4:g}; HP-01M), the gland loop corners at the corner "
                  f"blocks (the glands simply run out at the ends; R16 minimum loop, Q92), the leak port, inside radii at the web (R6 on the test pieces), and how the member is fixed to the "
-                 f"corner block. " + ("The parameter file carries a 56.6 mm seat lip for the hexagon (OPEN-17, proposal); 50 is drawn here as briefed. " if th == 120 else "") +
+                 f"corner block. " + ("The 50 mm hexagon seat lip drawn here was decided on 18 Dec 2026 (the parameter file carried 56.6 mm, OPEN-17, until 25 Dec). " if th == 120 else "") +
                  f"The straight P-06 stays in the library as a schematic.")
         dims = dict(depth="180 (panel z 0 to 180)", joint_face_length_along_lean=round(jf_len, 1), web_lean=f"{lean:.3f} deg", web_t=f"{FWEB:.0f} normal to the joint face",
                     flange=f"{FRAME_FL_W:.0f} x {FRAME_FL_T:.0f} at z 0-10", lip=f"{FRAME_FL_W:.0f} x {FRAME_FL_T:.0f} at z 170-180", glands=f"2 x {GW} x {GD} at z' {Z_G1:.0f} and {Z_G2:.0f}",

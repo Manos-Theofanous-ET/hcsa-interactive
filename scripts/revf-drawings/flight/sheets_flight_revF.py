@@ -19,7 +19,7 @@ Z1, Z2 = v("seal", "outer_cord_z"), v("seal", "outer_cord_z") + v("seal", "centr
 TP = v("pane", "thickness")
 MASS = {"P-01": 2.53, "P-02": 1.75, "P-03": 4.38, "P-04": 33.24, "P-04A": 12.77, "P-05": 28.28, "P-05A": 14.20, "P-06": 27.86, "P-07": 5.50, "P-08": 0.19, "P-14": 0.03}
 
-def sheet(no, title, status):
+def sheet(no, title, status, issue="Rev F flight design, 9 Nov 2026; reissued 17 Nov 2026, corner ties 180 kN"):
     fig = plt.figure(figsize=A3)
     fig.add_artist(Rectangle((0.01, 0.01), 0.98, 0.98, fill=False, lw=1.5, transform=fig.transFigure))
     tb = fig.add_axes([0.60, 0.012, 0.39, 0.12]); tb.axis("off"); tb.set_xlim(0, 1); tb.set_ylim(0, 1)
@@ -27,7 +27,7 @@ def sheet(no, title, status):
     for y in (0.75, 0.5, 0.25): tb.plot([0, 1], [y, y], lw=0.6, c="k")
     tb.plot([0.6, 0.6], [0, 0.75], lw=0.6, c="k")
     tb.text(0.02, 0.86, f"HCSA  {no}  {title}", fontsize=10.5, weight="bold", va="center")
-    tb.text(0.02, 0.62, "Rev F flight design, 9 Nov 2026; reissued 17 Nov 2026, corner ties 180 kN", fontsize=6.8, va="center")
+    tb.text(0.02, 0.62, issue, fontsize=6.8, va="center")
     tb.text(0.02, 0.37, f"Status: {status[:92]}", fontsize=6.2, va="center")
     tb.text(0.02, 0.12, "Drawn: Claude for M. Theofanous    Checked: -    Released: -", fontsize=8, va="center")
     tb.text(0.62, 0.62, "mm. Drawn from the parameters", fontsize=7.5, va="center")
@@ -63,7 +63,8 @@ def seam_bolt_positions():
 
 # ---------------- RF-05 seam cross-section of the flight design ----------------
 def rf05(pdf):
-    fig = sheet("RF-05", "Seam cross-section, hexagon to hexagon, at the first bolt", "frame 180, gland, bolt decided 5 Nov; hardpoint position decided 10 Nov; outer layers OPEN-11")
+    fig = sheet("RF-05", "Seam cross-section, hexagon to hexagon, at the first bolt", "frame 180, gland, bolt decided 5 Nov; hardpoint position decided 10 Nov; outer layers OPEN-11",
+                issue="Rev F flight design, 9 Nov 2026; reissued 25 Dec 2026, seat lip 50")
     ax = fig.add_axes([0.03, 0.17, 0.60, 0.76]); ax.set_aspect("equal"); ax.axis("off")
     m = math.radians(MH); u = np.array([-math.sin(m), math.cos(m)])          # joint plane direction, from the outer edge inward
     nrm = np.array([-math.cos(m), -math.sin(m)])                               # into the left panel, normal to the joint plane
@@ -115,7 +116,7 @@ def rf05(pdf):
     for s, lab, zt in ((Z1, "z' 18 outer gland, 7.1 x 4.0", 28), (Z2, "z' 32 inner gland", 62), (ZR, "z' 42 RTV566 bead, R3 recess", 76), (ZB, "z' 58 seam bolt NAS6705U27, 4 kN", 90)):
         ax.annotate(lab, jp(s, 2), (-250, zt), fontsize=6.8, va="center", ha="left", arrowprops=dict(arrowstyle="->", lw=0.5, color="#333"))
     pA, pB = jp(0, -60), jp(D, -60); ax.annotate("", pA, pB, arrowprops=dict(arrowstyle="<->", lw=0.7)); ax.text(*(jp(D / 2, -74)), "drawn 180 along the joint face (true face 192.7: 180 is square to the panel)", fontsize=7, rotation=90 - MH, ha="center", va="center")
-    ax.text(-250, 212, "L7: 21 mm BOROFLOAT 33 on a 2 mm strip, 10 mm clear of the web at its cabin face;\nthe 56.6 lip gives 20.0 mm of bite (OPEN-17)", fontsize=6.8, color=BLU, va="top")
+    ax.text(-250, 212, f"L7: 21 mm BOROFLOAT 33 on a 2 mm strip, 10 mm clear of the web at its cabin face;\nthe 50 mm seat lip (decided 18 Dec) gives {LIP_H - 10:.1f} mm of bite", fontsize=6.8, color=BLU, va="top")
     ax.text(-250, 248, "cabin scratch pane, cast acrylic, unloaded (envelope)", fontsize=6.5, color="#886")
     ax.text(-250, 4, "L1 6 mm fused silica, gap vented to space (position: Rev E stack proposal)", fontsize=6.5, color=BLU)
     ax.text(-250, 44, "L4 solar and L5 tint, 3.3 mm substrates; L6 shade envelope at z 95-115 (OPEN-11)", fontsize=6.5, color=BLU)
@@ -410,6 +411,6 @@ def rf09(pdf):
     pdf.savefig(fig); fig.savefig(f"{OUT}/RF-09_pentagon_GA.png", dpi=130); plt.close(fig)
 
 if __name__ == "__main__":
-    with PdfPages(f"{OUT}/HCSA_RevF_flight_sheets_RF-05_to_RF-09_17Nov2026.pdf") as pdf:
+    with PdfPages(f"{OUT}/HCSA_RevF_flight_sheets_RF-05_to_RF-09_25Dec2026.pdf") as pdf:
         rf05(pdf); rf06(pdf); rf07(pdf); rf08(pdf); rf09(pdf)
     print("flight sheets ok; bolts per seam:", len(seam_bolt_positions()), seam_bolt_positions()[:4])

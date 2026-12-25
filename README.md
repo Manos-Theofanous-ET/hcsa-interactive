@@ -205,5 +205,9 @@ base64 in JSON). Inter is loaded from `/fonts/`, not from Google Fonts.
 
 ## Rev F stills (`public/preview/revf/`)
 
-Web-size copies of the Rev F model stills of 11 Dec 2026, used on the front page.
+Web-size copies of the Rev F model stills, used on the front page: since 25 Dec 2026
+the renders of the model rebuilt with the 50 mm seat lip (`models/revF-2026-12-25/renders/`
+in the project files; 1,600 px, the unlabelled exploded views 1,200 px, JPEG quality 85).
+The seat lip in `scripts/revf-drawings/src/hcsa_params_revF.json` is 50 mm since the same
+day, and sheet RF-05 was reissued from it.
 Each caption there says which parts are drawn at true size and which are concept.
